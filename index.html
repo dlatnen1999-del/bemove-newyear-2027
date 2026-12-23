@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>비무브짐24 언양점 2027 새해 뽑기 이벤트</title>
 <meta name="claude:search" content="헬스장 새해 이벤트 랜딩페이지. 꽝 없는 뽑기로 회원권에 무료 이용 기간을 더해 주는 이벤트를 소개하고, 방문자가 이름과 번호를 남겨 상담을 신청한다. 실제 헬스장 내부 사진을 어둡게 깐 검정 바탕에 흰 글씨와 붉은 포인트, 등수표, 회원권 가격, 시설 사진 슬라이드, 자주 묻는 질문이 있다. 고급스러운 모바일 프로모션 페이지, 이벤트 신청 폼.">
-<meta name="description" content="비무브짐24 언양점 2027 새해 이벤트. 등록하시는 모든 분께 꽝 없는 뽑기 1회, 최소 7일부터 최대 1년까지 이용 기간 추가. 동반 가입 시 두 분 모두 10% 할인. 2027년 1월 31일까지.">
+<meta name="description" content="비무브짐24 언양점 2027 새해 이벤트. 꽝 없는 온라인 뽑기 1회, 회원권을 등록하면 뽑은 기간(최소 7일, 최대 1년)을 붙여서 이용. 동반 가입 시 두 분 모두 10% 할인. 2027년 1월 31일까지.">
 <meta property="og:title" content="2027 새해복 받아가세요 · 헬스 최대 1년 무료">
-<meta property="og:description" content="등록하시는 모든 분께 뽑기 1회. 최소 7일, 최대 1년 이용 기간을 더 드려요. 2027년 1월 31일까지.">
+<meta property="og:description" content="꽝 없는 뽑기 1회. 회원권을 등록하면 뽑은 기간을 붙여 드려요. 최소 7일, 최대 1년. 2027년 1월 31일까지.">
 <meta property="og:image" content="images/hero.jpg">
 
 <!-- ===== 메타 픽셀 =====
@@ -65,6 +65,9 @@ section{padding:88px 0}
 .ladder{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:28px 0 22px;border-top:1px solid rgba(255,255,255,.22);border-bottom:1px solid rgba(255,255,255,.22)}
 .ladder div{padding:12px 4px;text-align:center;border-left:1px solid rgba(255,255,255,.12)}
 .ladder div:first-child{border-left:0}
+.ladder div{padding-left:1px!important;padding-right:1px!important}
+.gacha:disabled{cursor:default}
+.gacha.drawn .hint{animation:none}
 .ladder span{display:block;font-size:12px;color:var(--sub)}
 .ladder b{display:block;font-family:'Oswald','Noto Sans KR',sans-serif;font-weight:300;font-size:clamp(18px,5.4vw,28px);line-height:1.2;white-space:nowrap}
 .ladder div:first-child b{color:var(--red);font-weight:500}
@@ -205,12 +208,12 @@ form{display:flex;flex-direction:column;gap:22px;margin-top:28px}
 .p1 b u{text-decoration:none;font-family:'Noto Sans KR',sans-serif;font-size:.3em;font-weight:900;margin-left:6px;letter-spacing:-0.04em}
 .p1 p{margin:10px 0 0;font-size:15px;color:#D8D2CB}
 .pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.tk{position:relative;padding:18px 18px 16px;background:#161618;border:1px solid var(--line)}
+.tk{position:relative;padding:18px 14px 16px;background:#161618;border:1px solid var(--line)}
 .tk::before,.tk::after{content:"";position:absolute;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
 .tk::before{left:-9px;clip-path:inset(0 0 0 50%)}
 .tk::after{right:-9px;clip-path:inset(0 50% 0 0)}
 .tk span{display:block;font-size:13px;font-weight:700;color:var(--sub);padding-bottom:10px;margin-bottom:10px;border-bottom:1px dashed rgba(255,255,255,.18)}
-.tk b{display:block;font-family:'Oswald',sans-serif;font-weight:300;font-size:clamp(40px,11vw,54px);line-height:1}
+.tk b{display:block;font-family:'Oswald',sans-serif;font-weight:300;font-size:clamp(32px,9vw,54px);line-height:1}
 .tk b u{text-decoration:none;font-family:'Noto Sans KR',sans-serif;font-size:16px;font-weight:500;margin-left:4px;color:var(--sub)}
 .tk small{display:block;margin-top:6px;font-size:13px;color:var(--mute)}
 .duohi{margin:22px 0 0;display:inline-block;padding:12px 18px;border:1px solid var(--red);background:rgba(217,40,47,.12);font-size:clamp(18px,5vw,24px);font-weight:700;letter-spacing:-0.03em;color:var(--ink)}
@@ -342,7 +345,7 @@ footer{background:#050505;color:var(--mute);font-size:12px;line-height:1.8;paddi
 <div class="txt">
 <div class="eyebrow reveal">2027 새해 이벤트 · 1월 31일까지</div>
 <h1 class="reveal r2">2027 새해복 받아가세요<b>헬스 최대 <em>1년</em> 무료</b></h1>
-<p class="sub reveal r3">등록하시는 모든 분께 뽑기 1회.<br>최소 7일부터 최대 1년까지, 이용 기간을 더 드려요.</p>
+<p class="sub reveal r3">지금 바로 뽑아 보세요. 꽝은 없어요.<br>회원권을 등록하면 뽑은 기간을 붙여 드려요.</p>
 </div>
 <button type="button" class="gacha reveal r2" id="gacha" aria-label="뽑기 기계 돌리기">
 <span class="beams" aria-hidden="true"></span><img class="stagei" src="images/gacha/stage.webp" alt="" width="1200" height="650">
@@ -357,12 +360,12 @@ footer{background:#050505;color:var(--mute);font-size:12px;line-height:1.8;paddi
 </div>
 </section>
 
-<!-- 캡슐이 열리는 장면: 등수·당첨 결과는 보여주지 않음 -->
+<!-- 캡슐이 열리는 장면: 당첨 기간을 보여준다 -->
 <div class="lucky" id="lucky" role="dialog" aria-modal="true" aria-labelledby="luckyt" hidden>
 <div class="rays" aria-hidden="true"></div>
 <div class="pop" aria-hidden="true"><div class="halo"></div><img class="bag" src="images/gacha/pouch.webp" alt="" loading="lazy"><img class="b" src="images/gacha/bottom.webp" alt="" loading="lazy"><img class="t" src="images/gacha/top.webp" alt="" loading="lazy"><img class="cap" src="images/gacha/closed.webp" alt="" loading="lazy"></div>
-<div class="msg"><h3 id="luckyt">새해 복 터졌다!</h3><p>꽝 없는 진짜 뽑기는 등록할 때 센터에서!<br>지금 신청해 두세요.</p>
-<a class="btn" id="luckygo" href="#apply">무료뽑기 신청하기</a>
+<div class="msg"><h3 id="luckyt">새해 복 터졌다!</h3><p id="luckyp"></p>
+<a class="btn" id="luckygo" href="#apply">뽑기 회원권 무료 이용하기</a>
 <button type="button" class="later" id="luckyx">조금 더 둘러볼게요</button></div>
 <div class="flash" aria-hidden="true"></div>
 </div>
@@ -374,8 +377,8 @@ footer{background:#050505;color:var(--mute);font-size:12px;line-height:1.8;paddi
 <button type="button" class="x" id="x" aria-label="닫기">✕</button>
 <div id="formwrap">
 <div class="eyebrow">이벤트 신청</div>
-<h2 style="margin-top:14px">새해 뽑기,<br><b>신청부터 하세요</b></h2>
-<p class="lead" style="font-size:15px">연락드려 회원권과 방문 날짜를 함께 정해드려요. 등록은 직접 보고 결정하세요.</p>
+<h2 style="margin-top:14px" id="formt">새해 뽑기,<br><b>신청부터 하세요</b></h2>
+<p class="lead" style="font-size:15px"><span id="formwin"></span>연락드려 회원권과 방문 날짜를 함께 정해드려요. 등록은 직접 보고 결정하세요.</p>
 <form id="form" novalidate>
 <div class="two">
 <label class="fld">이름<input type="text" id="name" placeholder="홍길동" autocomplete="name" maxlength="20"></label>
@@ -392,7 +395,7 @@ footer{background:#050505;color:var(--mute);font-size:12px;line-height:1.8;paddi
 </fieldset>
 <label class="pal"><input type="checkbox" id="pal"><span>가족·친구와 함께 등록할 예정이에요<small>함께 등록하면 두 분 모두 10% 할인</small></span></label>
 <div style="display:flex;flex-direction:column;gap:12px">
-<label class="chk"><input type="checkbox" id="agree"><span><b>[필수] 개인정보 수집·이용 동의</b><br>수집 항목: 이름, 휴대폰 번호, 관심 회원권, 희망 방문일, 운동 목적, 동반 가입 여부 · 목적: 이벤트 상담 및 방문 예약 안내 · 보관 기간: 상담 완료일로부터 1년. 동의하지 않으실 수 있으며, 이 경우 신청이 제한됩니다.</span></label>
+<label class="chk"><input type="checkbox" id="agree"><span><b>[필수] 개인정보 수집·이용 동의</b><br>수집 항목: 이름, 휴대폰 번호, 관심 회원권, 희망 방문일, 운동 목적, 동반 가입 여부, 뽑기 결과 · 목적: 이벤트 상담 및 방문 예약 안내 · 보관 기간: 상담 완료일로부터 1년. 동의하지 않으실 수 있으며, 이 경우 신청이 제한됩니다.</span></label>
 <label class="chk"><input type="checkbox" id="sms"><span>[선택] 이벤트·혜택 문자 수신</span></label>
 </div>
 <div class="err" id="err" role="alert" hidden></div>
@@ -403,6 +406,7 @@ footer{background:#050505;color:var(--mute);font-size:12px;line-height:1.8;paddi
 <div class="done" id="done" role="status" hidden tabindex="-1">
 <div class="mk"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9282F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></div>
 <h3>신청이 완료됐어요</h3>
+<p id="donewin" style="color:#fff;font-weight:700"></p>
 <p>상담 가능 시간(09:00~23:00)에 연락드려 회원권과 방문 날짜를 안내해 드릴게요. 밤늦게 신청하셨다면 다음 날 오전에 연락드려요.</p>
 <p style="font-size:14px">급하시면 전화 주세요 · <a href="tel:050713327929">0507.1332.7929</a></p>
 </div>
@@ -419,9 +423,9 @@ footer{background:#050505;color:var(--mute);font-size:12px;line-height:1.8;paddi
 <div class="evrow">
 <div class="prize" id="prize"></div>
 <div class="steps">
-<div><span class="n os">1</span><p style="margin:0"><b>회원권 선택</b><span>3개월 · 6개월 · 1년</span></p></div>
-<div><span class="n os">2</span><p style="margin:0"><b>뽑기 1회</b><span>모든 분께 한 번</span></p></div>
-<div><span class="n os">3</span><p style="margin:0"><b>기간 추가</b><span>가격은 그대로</span></p></div>
+<div><span class="n os">1</span><p style="margin:0"><b>뽑기 1회</b><span>지금 바로, 꽝 없이</span></p></div>
+<div><span class="n os">2</span><p style="margin:0"><b>회원권 등록</b><span>3개월 · 6개월 · 1년</span></p></div>
+<div><span class="n os">3</span><p style="margin:0"><b>뽑은 기간 붙이기</b><span>가격은 그대로</span></p></div>
 </div>
 </div>
 <p class="min">꽝 없이 <b>최소 7일, 최대 1년</b>을 더 드려요.</p>
@@ -437,7 +441,7 @@ footer{background:#050505;color:var(--mute);font-size:12px;line-height:1.8;paddi
 <div>
 <div class="eyebrow">회원권 가격</div>
 <div class="prices" id="prices"></div>
-<p class="ex">예시: 1년 회원권 등록 후 1등이 나오면 1년 + 1년 무료</p>
+<p class="ex">예시: 30일을 뽑고 1년 회원권을 등록하면 1년 + 30일 이용</p>
 </div>
 <div>
 <div class="duo">
@@ -515,8 +519,29 @@ const bar = $('top');
 const onScroll = () => bar.classList.toggle('solid', scrollY > 40);
 addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
-// 등수
-const P = [['1등', '1년'], ['2등', '60일'], ['3등', '30일'], ['4등', '15일'], ['5등', '7일']];
+// 등수: [이름, 기간, 확률(%)]. 합계는 100
+const P = [['1등', '1년', 0.1], ['2등', '60일', 0.9], ['3등', '30일', 14], ['4등', '15일', 84.9], ['5등', '7일', 0.1]];
+
+// 뽑기는 한 사람(브라우저)당 1회. 다시 눌러도 처음 결과가 그대로 나온다
+const WIN = 'bmove_ny2027_win';
+let win = null;
+try { win = P.find(p => p[1] === localStorage.getItem(WIN)) || null; } catch (e) {}
+// 한 번 뽑으면 기계를 잠근다. 새로고침하거나 다시 들어와도 잠긴 채로 결과만 보인다
+const lockDraw = () => {
+  const g = $('gacha');
+  g.disabled = true; g.classList.add('drawn');
+  g.querySelector('.hint').textContent = win[1] + ' 당첨 완료!';
+  g.setAttribute('aria-label', '뽑기 완료: ' + win[0] + ' ' + win[1] + ' 무료 당첨');
+};
+if (win) lockDraw();
+const drawPrize = () => {
+  if (win) return win;
+  let n = Math.random() * P.reduce((a, p) => a + p[2], 0);
+  win = P.find(p => (n -= p[2]) < 0) || P[P.length - 1];
+  try { localStorage.setItem(WIN, win[1]); } catch (e) {}
+  lockDraw();
+  return win;
+};
 $('ladder').innerHTML = P.map(p => '<div><span>' + p[0] + '</span><b>' + p[1] + '</b></div>').join('');
 const sp = t => { const m = t.match(/^(\d+)(.+)$/); return m[1] + '<u>' + m[2] + '</u>'; };
 $('prize').innerHTML =
@@ -543,9 +568,9 @@ gal.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') step(-1); if (
 
 // FAQ
 const F = [
-  ['뽑기는 언제 하나요?', '회원권을 등록하실 때 한 번 뽑아요. 등록하시는 모든 분께 1회씩 드려요.'],
+  ['뽑기는 언제 하나요?', '이 페이지에서 바로 뽑을 수 있어요. 한 분당 1회예요.'],
   ['정말 꽝이 없나요?', '네. 가장 낮은 5등도 7일이 추가돼요. 최소 7일부터 최대 1년까지예요.'],
-  ['뽑은 기간은 어떻게 받나요?', '회원권 가격은 그대로이고, 뽑은 기간만큼 이용 기간이 늘어나요.'],
+  ['뽑은 기간은 어떻게 받나요?', '회원권을 등록하시면 뽑은 기간을 붙여 드려요. 예를 들어 30일을 뽑고 3개월을 등록하면 3개월 + 30일이에요. 뽑은 기간만 따로 이용하실 수는 없어요.'],
   ['동반 가입 할인은 어떻게 받나요?', '가족·친구와 함께 등록하시면 두 분 모두 10% 할인해 드려요.'],
   ['상담받으면 꼭 등록해야 하나요?', '아니요. 신청은 결제 없이 이름과 번호만 남기시면 되고, 센터를 직접 보고 천천히 결정하셔도 돼요.'],
   ['운동을 오래 쉬었는데 괜찮을까요?', '괜찮아요. 처음이거나 오래 쉬었던 분도 많이 오세요. 기구 쓰는 법부터 편하게 물어보세요.'],
@@ -556,7 +581,9 @@ const F = [
 $('faq').innerHTML = F.map(q => '<details><summary>' + q[0] + '</summary><p>' + q[1] + '</p></details>').join('');
 
 // 신청 폼: 처음엔 숨기고, 신청 버튼을 누르면 열기
-const openForm = () => { $('apply').hidden = false; document.body.classList.add('lock'); setTimeout(() => { ($('formwrap').hidden ? $('x') : $('name')).focus({ preventScroll: true }); }, 50); };
+const openForm = () => {
+  if (win) { $('formt').innerHTML = '뽑은 ' + win[1] + ',<br><b>회원권에 붙이세요</b>'; $('formwin').textContent = '회원권을 등록하시면 ' + win[1] + '을 무료로 붙여 드려요. '; }
+  $('apply').hidden = false; document.body.classList.add('lock'); setTimeout(() => { ($('formwrap').hidden ? $('x') : $('name')).focus({ preventScroll: true }); }, 50); };
 const closeForm = () => { $('apply').hidden = true; document.body.classList.remove('lock'); };
 $('x').addEventListener('click', closeForm);
 $('apply').addEventListener('click', e => { if (e.target === $('apply') || e.target === $('apply').firstElementChild) closeForm(); });
@@ -564,7 +591,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('apply'
 document.querySelectorAll('a[href="#apply"]').forEach(x => x.addEventListener('click', e => { e.preventDefault(); openForm(); }));
 if (location.hash === '#apply') openForm();
 
-// 가챠 기계: 등수·당첨 결과 없이 복주머니만 나온다
+// 가챠 기계: 기계를 돌리면 당첨 기간이 나온다
 {
   const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
   const N = 42, fr = [], m = $('gacha'), cv = $('mc'), cx = cv.getContext('2d');
@@ -601,15 +628,18 @@ if (location.hash === '#apply') openForm();
   // 떠다니는 금가루
   if (!calm) $('dust').innerHTML = Array.from({ length: 22 }, (_, i) => { const z = 2 + i * 7 % 5, t = 9 + i * 5 % 8; return '<i style="left:' + (i * 37 % 100) + '%;width:' + z + 'px;height:' + z + 'px;animation-duration:' + t + 's;animation-delay:-' + (i * 1.7 % t).toFixed(1) + 's"></i>'; }).join('');
 
-  const reset = () => { m.classList.remove('on'); cv.hidden = true; m.disabled = false; };
+  const reset = () => { m.classList.remove('on'); cv.hidden = true; m.disabled = !!win; };
   const reveal = () => {
+    const w = drawPrize();
+    $('luckyt').textContent = w[0] + '! ' + w[1] + ' 무료 당첨';
+    $('luckyp').innerHTML = '회원권을 등록하면 뽑은 ' + w[1] + '을<br>함께 붙여서 사용할 수 있어요.';
     $('lucky').hidden = false; document.body.classList.add('lock');
     setTimeout(() => { if (!$('lucky').hidden) { party(); try { navigator.vibrate && navigator.vibrate([30, 40, 60]); } catch (e) {} } }, 1700);
     setTimeout(() => { if (!$('lucky').hidden) $('luckygo').focus({ preventScroll: true }); reset(); }, calm ? 50 : 2300);
   };
   const shut = () => { $('lucky').hidden = true; document.body.classList.remove('lock'); if ($('confetti')) $('confetti').style.display = 'none'; };
   m.addEventListener('click', () => {
-    if (m.disabled) return;
+    if (m.disabled || win) return;
     m.disabled = true; load();
     if (calm) return reveal();
     m.classList.add('on');
@@ -621,7 +651,7 @@ if (location.hash === '#apply') openForm();
     };
     requestAnimationFrame(play);
   });
-  $('luckyx').addEventListener('click', () => { shut(); m.focus({ preventScroll: true }); });
+  $('luckyx').addEventListener('click', () => { shut(); document.querySelector('.hero .go .btn').focus({ preventScroll: true }); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('lucky').hidden) shut(); });
   $('luckygo').addEventListener('click', () => { shut(); openForm(); });
 }
@@ -686,7 +716,7 @@ $('form').addEventListener('submit', e => {
   busy = true; $('submit').disabled = true; $('submit').textContent = '신청 중...';
   const data = {
     name, phone: phone.value, visitDate: $('date').value, goal, plan, companion: $('pal').checked ? '동반 가입 예정' : '',
-    sms: $('sms').checked, utm, event: EVENT,
+    sms: $('sms').checked, utm, event: EVENT + ' (' + drawPrize()[1] + ' 당첨)',
     page: location.origin + location.pathname, submittedAt: new Date().toLocaleString('ko-KR')
   };
   try { if (window.fbq) fbq('track', 'Lead', { content_name: EVENT }); } catch (x) {}
@@ -694,6 +724,7 @@ $('form').addEventListener('submit', e => {
     .catch(() => {})
     .then(() => {
       mark(p);
+      $('donewin').textContent = '뽑기 결과: ' + win[0] + ' ' + win[1] + ' 무료. 회원권 등록 시 붙여 드려요.';
       $('formwrap').hidden = true; $('done').hidden = false; $('done').focus();
       busy = false;
     });
